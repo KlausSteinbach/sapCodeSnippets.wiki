@@ -16,4 +16,6 @@ You would like to update several different widgets depending on the KPI selected
 
    TableId.getDatasource().setDimensionFilter(Alias.MeasureDimension, key);//Overrides the Measure Dimension containing only new KPI
    
-
+As this would be possible without any code with support of my idea
+https://influence.sap.com/sap/ino/#/idea/355032
+Please vote.
